@@ -4,8 +4,7 @@ A Windows download manager built with React, Vite, Express, and Electron.
 
 A Mobile download manager.
 
-<img width="397" height="285" alt="image" src="https://github.com/user-attachments/assets/feae3f46-6647-410b-bb30-b45c27bd1f76" />
-
+<img width="392" height="277" alt="image" src="https://github.com/user-attachments/assets/027c318c-b113-4053-aa48-29869d6655a0" />
 
 ## What it does
 
