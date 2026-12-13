@@ -2,8 +2,7 @@
 
 A Windows download manager built with React, Vite, Express, and Electron.
 
-<img width="386" height="285" alt="image" src="https://github.com/user-attachments/assets/ae64cbc7-b279-458d-900c-9f176fe6bd82" />
-
+<img width="380" height="277" alt="image" src="https://github.com/user-attachments/assets/0865f596-8f75-46b7-b8a6-60e9960ff998" />
 
 ## What it does
 
