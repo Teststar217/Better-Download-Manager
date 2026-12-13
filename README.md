@@ -1,6 +1,7 @@
 # BDM — Better Download Manager
 
 A Windows 11 download manager built with React, Vite, Express, and Electron.
+
 <img width="386" height="285" alt="image" src="https://github.com/user-attachments/assets/ae64cbc7-b279-458d-900c-9f176fe6bd82" />
 
 
