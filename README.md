@@ -1,8 +1,10 @@
 # BDM — Better Download Manager
 
 A Windows download manager built with React, Vite, Express, and Electron.
+And Mobile download manager.
 
-<img width="380" height="277" alt="image" src="https://github.com/user-attachments/assets/0865f596-8f75-46b7-b8a6-60e9960ff998" />
+<img width="397" height="285" alt="image" src="https://github.com/user-attachments/assets/feae3f46-6647-410b-bb30-b45c27bd1f76" />
+
 
 ## What it does
 
