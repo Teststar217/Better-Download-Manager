@@ -38,7 +38,7 @@ https://www.virustotal.com/gui/file/3292f0ac92cdf7dfaafad198ccbe7cbbdc57b0aef062
 
 # Mobile version
 ## Design
-<img width="760" height="1600" alt="image" src="https://github.com/user-attachments/assets/5c5691e7-6f22-4ebe-8aaa-e24f61bd668f" />
+<img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/5c5691e7-6f22-4ebe-8aaa-e24f61bd668f" />
 
 ## Features
 <img width="435" height="1599" alt="image" src="https://github.com/user-attachments/assets/3d424421-d705-4c62-b842-d07ca67e3c45" />
