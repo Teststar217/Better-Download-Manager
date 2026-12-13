@@ -41,7 +41,7 @@ https://www.virustotal.com/gui/file/3292f0ac92cdf7dfaafad198ccbe7cbbdc57b0aef062
 <img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/5c5691e7-6f22-4ebe-8aaa-e24f61bd668f" />
 
 ## Features
-<img width="276" height="650" alt="image" src="https://github.com/user-attachments/assets/3d424421-d705-4c62-b842-d07ca67e3c45" />
+<img width="230" height="650" alt="image" src="https://github.com/user-attachments/assets/3d424421-d705-4c62-b842-d07ca67e3c45" />
 
 ## Download Anything
 <img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/0956a74f-188e-4277-ac7b-736e9e583ffa" />
