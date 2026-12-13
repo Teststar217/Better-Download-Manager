@@ -10,3 +10,24 @@ A Windows 11 download manager built with React, Vite, Express, and Electron.
 - **Scheduler and limits**: Global speed cap, concurrency controls, and quiet-hours scheduling.
 - **Light and dark themes**: Follows Windows 11 light/dark styling with tabular numerals and optional SHA-256 verification.
 - Its safe, optimized and fast you can check it on VirusTotal for yourself.
+
+## Features
+# Design
+Modern and minimal fitting Windows 11
+<img width="1572" height="1002" alt="image" src="https://github.com/user-attachments/assets/88e12536-22db-4d39-b7b0-86a34814a79a" />
+
+# Features
+<img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/cbc2e253-529a-4a2b-941b-6013ad42d713" />
+
+# Download Anything
+<img width="1572" height="997" alt="image" src="https://github.com/user-attachments/assets/c50503da-00b3-45da-92b0-471047e84bf3" />
+
+# Bulk download 
+By pasting the link with part1,2,3,4,5,5 rar.
+Collects all the download links and downloads them.
+<img width="1577" height="1010" alt="image" src="https://github.com/user-attachments/assets/aa411560-adc3-4a12-a0d4-635bef9c10dc" />
+
+# VirusTotal Check
+https://www.virustotal.com/gui/file/3292f0ac92cdf7dfaafad198ccbe7cbbdc57b0aef0620bd33b58163461380200?nocache=1
+<img width="1900" height="366" alt="image" src="https://github.com/user-attachments/assets/2928de41-2875-4af3-b6bf-fb95efbf2230" />
+
