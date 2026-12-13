@@ -23,8 +23,8 @@ Modern and minimal fitting Windows 11
 <img width="1572" height="997" alt="image" src="https://github.com/user-attachments/assets/c50503da-00b3-45da-92b0-471047e84bf3" />
 
 # Bulk download 
-By pasting the link with part1,2,3,4,5,5 rar.
-Collects all the download links and downloads them.
+By pasting the link that has multiple download links like part1,2,3,4,5,6,7,8,9......
+It collects all the download links and downloads them.
 <img width="1577" height="1010" alt="image" src="https://github.com/user-attachments/assets/aa411560-adc3-4a12-a0d4-635bef9c10dc" />
 
 # VirusTotal Check
