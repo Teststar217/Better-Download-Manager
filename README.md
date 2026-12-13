@@ -41,7 +41,7 @@ https://www.virustotal.com/gui/file/3292f0ac92cdf7dfaafad198ccbe7cbbdc57b0aef062
 <img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/5c5691e7-6f22-4ebe-8aaa-e24f61bd668f" />
 
 ## Features
-<img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/3d424421-d705-4c62-b842-d07ca67e3c45" />
+<img width="276" height="650" alt="image" src="https://github.com/user-attachments/assets/3d424421-d705-4c62-b842-d07ca67e3c45" />
 
 ## Download Anything
 <img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/0956a74f-188e-4277-ac7b-736e9e583ffa" />
@@ -49,6 +49,7 @@ https://www.virustotal.com/gui/file/3292f0ac92cdf7dfaafad198ccbe7cbbdc57b0aef062
 ## Bulk download 
 Paste the link with multiple downloads like part1,2,3,4,5,6 etc.. it will give a option to open BDM browser after scanning everything click it and on top it will say Download All.
 It collects all the download links and downloads them.
+
 <img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/3eb75074-d7c6-47b4-87ca-fb4f8f465fcf" />
 
 ## VirusTotal Check
