@@ -9,4 +9,4 @@ A Windows 11 download manager built with React, Vite, Express, and Electron.
 - **Multi-part batching**: Paste all `.part1.rar`, `.part2.rar`, `.001`, `.002` links together in one box. BDM extracts each link, probes sizes, groups parts into a collapsible bundle, and downloads sequentially or in parallel.
 - **Scheduler and limits**: Global speed cap, concurrency controls, and quiet-hours scheduling.
 - **Light and dark themes**: Follows Windows 11 light/dark styling with tabular numerals and optional SHA-256 verification.
-- Its safe, optimized and fast do you can check it on VirusTotal for yourself.
+- Its safe, optimized and fast you can check it on VirusTotal for yourself.
