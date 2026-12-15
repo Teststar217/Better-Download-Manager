@@ -1,18 +1,18 @@
-# BDM (Better Download Manager)
-
-A Windows 11, Android and web download manager built with React, Vite, Express, Electron, and Capacitor.
+# Tachyon
 
 <img width="401" height="267" alt="image" src="https://github.com/user-attachments/assets/a4f3bc79-d96b-49da-90ee-9cc93836da62" />
 
+A Windows 11, Android
+
 ## Features
 
-- Multi-stream byte-range downloads (up to 16 parallel lanes in browser mode, 32 on desktop) with per-lane progress bars and speed graphing
+- Multi-stream byte-range downloads (up to 32 parallel lanes with dynamic work-stealing on desktop and Android) with per-lane progress bars and speed graphing
 - Video and audio quality selection via `yt-dlp` and `ffmpeg` (YouTube, Vimeo, TikTok, Twitch, Dailymotion, and direct streams), including subtitles and cover art
 - Multi-part archive batching for `.part1.rar`, `.001`, `.r01`, and link-list pages
 - Built-in browser window for hosters behind interactive or Cloudflare checks
 - Bandwidth cap, concurrency limit, and quiet-hours scheduler
 - Optional SHA-256 verification and light/dark themes
-- Chromium browser extension (`browser-extension/`) to intercept browser downloads via `127.0.0.1:47821`
+- Chromium browser extension (`browser-extension/`)
 
 # Windows
 ## Design
