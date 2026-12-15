@@ -17,22 +17,18 @@ A Windows 11, Android
 # Windows
 ## Design
 Modern and minimal fitting Windows 11
-<img width="1572" height="1002" alt="image" src="https://github.com/user-attachments/assets/88e12536-22db-4d39-b7b0-86a34814a79a" />
+<img width="1577" height="972" alt="image" src="https://github.com/user-attachments/assets/56a4e4d5-835a-443b-aef8-bd15d78b058d" />
 
 ## Features
-<img width="276" height="612" alt="image" src="https://github.com/user-attachments/assets/cbc2e253-529a-4a2b-941b-6013ad42d713" />
+<img width="277" height="967" alt="image" src="https://github.com/user-attachments/assets/35c0b27c-56e0-4018-b696-c07d21ddb06a" />
 
 ## Download Anything
-<img width="1572" height="997" alt="image" src="https://github.com/user-attachments/assets/c50503da-00b3-45da-92b0-471047e84bf3" />
+<img width="1567" height="962" alt="image" src="https://github.com/user-attachments/assets/7bf37f85-476b-4320-99fa-ab450b09d394" />
 
 ## Bulk download 
 By pasting the link that has multiple download links like part1,2,3,4,5,6,7,8,9......
 It collects all the download links and downloads them.
-<img width="1577" height="1010" alt="image" src="https://github.com/user-attachments/assets/aa411560-adc3-4a12-a0d4-635bef9c10dc" />
-
-## VirusTotal Check
-https://www.virustotal.com/gui/file/3292f0ac92cdf7dfaafad198ccbe7cbbdc57b0aef0620bd33b58163461380200?nocache=1
-<img width="1900" height="366" alt="image" src="https://github.com/user-attachments/assets/2928de41-2875-4af3-b6bf-fb95efbf2230" />
+<img width="1571" height="965" alt="image" src="https://github.com/user-attachments/assets/620a8bb8-a2b9-4ea0-bed3-3e9505624d2a" />
 
 # Mobile version
 ## Design
