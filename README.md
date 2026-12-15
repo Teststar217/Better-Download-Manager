@@ -1,19 +1,18 @@
-# BDM — Better Download Manager
+# BDM (Better Download Manager)
 
-A Windows download manager built with React, Vite, Express, and Electron.
+A Windows 11, Android and web download manager built with React, Vite, Express, Electron, and Capacitor.
 
-A Mobile download manager.
+<img width="401" height="267" alt="image" src="https://github.com/user-attachments/assets/a4f3bc79-d96b-49da-90ee-9cc93836da62" />
 
-<img width="392" height="277" alt="image" src="https://github.com/user-attachments/assets/027c318c-b113-4053-aa48-29869d6655a0" />
+## Features
 
-## What it does
-
-- **Segmented parallel downloads**: Splits resumable HTTP/HTTPS files across multiple byte-range lanes (up to 16 in browser, 32 on desktop) with a per-lane progress bar and speed graph.
-- **Video quality picker**: Paste a YouTube, Vimeo, TikTok, Twitch, Dailymotion, or other supported link to inspect details and choose a quality (`2160p`, `1440p`, `1080p`, `720p`, `480p`, `360p`, video-only, or MP3/M4A/Opus audio), plus optional subtitles and cover art.
-- **Multi-part batching**: Paste all `.part1.rar`, `.part2.rar`, `.001`, `.002` links together in one box. BDM extracts each link, probes sizes, groups parts into a collapsible bundle, and downloads sequentially or in parallel.
-- **Scheduler and limits**: Global speed cap, concurrency controls, and quiet-hours scheduling.
-- **Light and dark themes**: Follows Windows 11 light/dark styling with tabular numerals and optional SHA-256 verification.
-- Its safe, optimized and fast you can check it on VirusTotal for yourself.
+- Multi-stream byte-range downloads (up to 16 parallel lanes in browser mode, 32 on desktop) with per-lane progress bars and speed graphing
+- Video and audio quality selection via `yt-dlp` and `ffmpeg` (YouTube, Vimeo, TikTok, Twitch, Dailymotion, and direct streams), including subtitles and cover art
+- Multi-part archive batching for `.part1.rar`, `.001`, `.r01`, and link-list pages
+- Built-in browser window for hosters behind interactive or Cloudflare checks
+- Bandwidth cap, concurrency limit, and quiet-hours scheduler
+- Optional SHA-256 verification and light/dark themes
+- Chromium browser extension (`browser-extension/`) to intercept browser downloads via `127.0.0.1:47821`
 
 # Windows
 ## Design
