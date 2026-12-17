@@ -16,10 +16,10 @@ A Windows 11, Android
 
 ## Design
 Modern and minimal fitting Windows 11
-<img width="296" height="898" alt="image" src="https://github.com/user-attachments/assets/033c5279-adfa-4197-a536-d3360e8590d2" />
+<img width="1583" height="1017" alt="image" src="https://github.com/user-attachments/assets/1310162e-e801-4906-94b7-bd8e7bf84667" />
 
 ## Features
-<img width="277" height="967" alt="image" src="https://github.com/user-attachments/assets/35c0b27c-56e0-4018-b696-c07d21ddb06a" />
+<img width="296" height="895" alt="image" src="https://github.com/user-attachments/assets/b47199f9-7495-406f-8002-0df53b85d8b1" />
 
 ## Download Anything
 ![Uploading image.png…]()
