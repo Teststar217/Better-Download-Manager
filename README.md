@@ -1,6 +1,6 @@
 # Tachyon
 
-<img width="401" height="267" alt="image" src="https://github.com/user-attachments/assets/a4f3bc79-d96b-49da-90ee-9cc93836da62" />
+<img width="1583" height="1017" alt="image" src="https://github.com/user-attachments/assets/4bb8aa3a-c98c-455a-9e83-f92a37e9b164" />
 
 A Windows 11, Android
 
@@ -16,13 +16,13 @@ A Windows 11, Android
 
 ## Design
 Modern and minimal fitting Windows 11
-<img width="1577" height="972" alt="image" src="https://github.com/user-attachments/assets/56a4e4d5-835a-443b-aef8-bd15d78b058d" />
+<img width="296" height="898" alt="image" src="https://github.com/user-attachments/assets/033c5279-adfa-4197-a536-d3360e8590d2" />
 
 ## Features
 <img width="277" height="967" alt="image" src="https://github.com/user-attachments/assets/35c0b27c-56e0-4018-b696-c07d21ddb06a" />
 
 ## Download Anything
-<img width="1567" height="962" alt="image" src="https://github.com/user-attachments/assets/7bf37f85-476b-4320-99fa-ab450b09d394" />
+![Uploading image.png…]()
 
 ## Bulk download 
 By pasting the link that has multiple download links like part1,2,3,4,5,6,7,8,9......
