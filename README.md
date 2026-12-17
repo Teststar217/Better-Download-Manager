@@ -1,6 +1,6 @@
 # Tachyon
 
-<img width="1583" height="1017" alt="image" src="https://github.com/user-attachments/assets/4bb8aa3a-c98c-455a-9e83-f92a37e9b164" />
+<img width="315" height="255" alt="image" src="https://github.com/user-attachments/assets/ef992302-3227-46fe-9a95-1310fe2c917e" />
 
 A Windows 11, Android
 
